@@ -1,3 +1,0 @@
-module AppLogger {
-    header "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/AppLogger.build/include/AppLogger-Swift.h"
-}
