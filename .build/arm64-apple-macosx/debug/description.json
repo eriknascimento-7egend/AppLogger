@@ -1,0 +1,811 @@
+{
+  "builtTestProducts" : [
+    {
+      "binaryPath" : "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/AppLoggerPackageTests.xctest/Contents/MacOS/AppLoggerPackageTests",
+      "packagePath" : "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger",
+      "productName" : "AppLoggerPackageTests"
+    }
+  ],
+  "copyCommands" : {
+
+  },
+  "explicitTargetDependencyImportCheckingMode" : {
+    "none" : {
+
+    }
+  },
+  "generatedSourceTargetSet" : [
+
+  ],
+  "pluginDescriptions" : [
+
+  ],
+  "swiftCommands" : {
+    "C.AppLogger-arm64-apple-macosx-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/AppLogger.build/sources",
+      "importPath" : "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/Sources/AppLogger/AppLogger.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/Sources/AppLogger/DeviceInfo.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/Sources/AppLogger/Gzip.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/Sources/AppLogger/IngestKey.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/Sources/AppLogger/JSONValue.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/Sources/AppLogger/Log.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/Sources/AppLogger/LogCategory.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/Sources/AppLogger/LogEvent.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/Sources/AppLogger/LogLevel.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/Sources/AppLogger/LogTransport.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/Sources/AppLogger/PIIScrubber.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/Sources/AppLogger/RemoteLogTransport.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/AppLogger.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "AppLogger",
+      "moduleOutputPath" : "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/Modules/AppLogger.swiftmodule",
+      "objects" : [
+        "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/AppLogger.build/AppLogger.swift.o",
+        "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/AppLogger.build/DeviceInfo.swift.o",
+        "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/AppLogger.build/Gzip.swift.o",
+        "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/AppLogger.build/IngestKey.swift.o",
+        "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/AppLogger.build/JSONValue.swift.o",
+        "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/AppLogger.build/Log.swift.o",
+        "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/AppLogger.build/LogCategory.swift.o",
+        "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/AppLogger.build/LogEvent.swift.o",
+        "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/AppLogger.build/LogLevel.swift.o",
+        "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/AppLogger.build/LogTransport.swift.o",
+        "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/AppLogger.build/PIIScrubber.swift.o",
+        "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/AppLogger.build/RemoteLogTransport.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx12.0",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-j8",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-emit-objc-header",
+        "-emit-objc-header-path",
+        "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/AppLogger.build/include/AppLogger-Swift.h",
+        "-swift-version",
+        "6",
+        "-plugin-path",
+        "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "applogger"
+      ],
+      "outputFileMapPath" : "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/AppLogger.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/AppLogger.build/AppLogger.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/AppLogger.build/DeviceInfo.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/AppLogger.build/Gzip.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/AppLogger.build/IngestKey.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/AppLogger.build/JSONValue.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/AppLogger.build/Log.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/AppLogger.build/LogCategory.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/AppLogger.build/LogEvent.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/AppLogger.build/LogLevel.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/AppLogger.build/LogTransport.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/AppLogger.build/PIIScrubber.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/AppLogger.build/RemoteLogTransport.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/Modules/AppLogger.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/Sources/AppLogger/AppLogger.swift",
+        "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/Sources/AppLogger/DeviceInfo.swift",
+        "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/Sources/AppLogger/Gzip.swift",
+        "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/Sources/AppLogger/IngestKey.swift",
+        "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/Sources/AppLogger/JSONValue.swift",
+        "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/Sources/AppLogger/Log.swift",
+        "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/Sources/AppLogger/LogCategory.swift",
+        "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/Sources/AppLogger/LogEvent.swift",
+        "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/Sources/AppLogger/LogLevel.swift",
+        "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/Sources/AppLogger/LogTransport.swift",
+        "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/Sources/AppLogger/PIIScrubber.swift",
+        "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/Sources/AppLogger/RemoteLogTransport.swift"
+      ],
+      "tempsPath" : "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/AppLogger.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.AppLoggerPackageTests-arm64-apple-macosx-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/AppLoggerPackageTests.build/sources",
+      "importPath" : "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/AppLoggerPackageTests.derived/runner.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/Modules/AppLoggerTests.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/AppLoggerPackageTests.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "AppLoggerPackageTests",
+      "moduleOutputPath" : "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/Modules/AppLoggerPackageTests.swiftmodule",
+      "objects" : [
+        "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/AppLoggerPackageTests.build/runner.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx12.0",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-Xfrontend",
+        "-enable-cross-import-overlays",
+        "-j8",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-emit-objc-header",
+        "-emit-objc-header-path",
+        "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/AppLoggerPackageTests.build/include/AppLoggerPackageTests-Swift.h",
+        "-plugin-path",
+        "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "applogger"
+      ],
+      "outputFileMapPath" : "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/AppLoggerPackageTests.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/AppLoggerPackageTests.build/runner.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/Modules/AppLoggerPackageTests.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/AppLoggerPackageTests.derived/runner.swift"
+      ],
+      "tempsPath" : "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/AppLoggerPackageTests.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.AppLoggerTests-arm64-apple-macosx-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/AppLoggerTests.build/sources",
+      "importPath" : "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/Tests/AppLoggerTests/AppLoggerTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/Modules/AppLogger.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/AppLoggerTests.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "AppLoggerTests",
+      "moduleOutputPath" : "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/Modules/AppLoggerTests.swiftmodule",
+      "objects" : [
+        "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/AppLoggerTests.build/AppLoggerTests.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx14.0",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-Xfrontend",
+        "-enable-cross-import-overlays",
+        "-j8",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-swift-version",
+        "6",
+        "-plugin-path",
+        "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "applogger"
+      ],
+      "outputFileMapPath" : "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/AppLoggerTests.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/AppLoggerTests.build/AppLoggerTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/Modules/AppLoggerTests.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/Tests/AppLoggerTests/AppLoggerTests.swift"
+      ],
+      "tempsPath" : "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/AppLoggerTests.build",
+      "wholeModuleOptimization" : false
+    }
+  },
+  "swiftFrontendCommands" : {
+
+  },
+  "swiftTargetScanArgs" : {
+    "AppLogger" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "AppLogger",
+      "-package-name",
+      "applogger",
+      "-c",
+      "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/Sources/AppLogger/AppLogger.swift",
+      "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/Sources/AppLogger/DeviceInfo.swift",
+      "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/Sources/AppLogger/Gzip.swift",
+      "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/Sources/AppLogger/IngestKey.swift",
+      "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/Sources/AppLogger/JSONValue.swift",
+      "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/Sources/AppLogger/Log.swift",
+      "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/Sources/AppLogger/LogCategory.swift",
+      "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/Sources/AppLogger/LogEvent.swift",
+      "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/Sources/AppLogger/LogLevel.swift",
+      "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/Sources/AppLogger/LogTransport.swift",
+      "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/Sources/AppLogger/PIIScrubber.swift",
+      "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/Sources/AppLogger/RemoteLogTransport.swift",
+      "-I",
+      "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx12.0",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-j8",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-emit-objc-header",
+      "-emit-objc-header-path",
+      "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/AppLogger.build/include/AppLogger-Swift.h",
+      "-swift-version",
+      "6",
+      "-plugin-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "applogger",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ],
+    "AppLoggerPackageTests" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "AppLoggerPackageTests",
+      "-package-name",
+      "applogger",
+      "-c",
+      "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/AppLoggerPackageTests.derived/runner.swift",
+      "-I",
+      "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx12.0",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-Xfrontend",
+      "-enable-cross-import-overlays",
+      "-j8",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-emit-objc-header",
+      "-emit-objc-header-path",
+      "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/AppLoggerPackageTests.build/include/AppLoggerPackageTests-Swift.h",
+      "-plugin-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "applogger",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ],
+    "AppLoggerTests" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "AppLoggerTests",
+      "-package-name",
+      "applogger",
+      "-c",
+      "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/Tests/AppLoggerTests/AppLoggerTests.swift",
+      "-I",
+      "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx14.0",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-Xfrontend",
+      "-enable-cross-import-overlays",
+      "-j8",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-swift-version",
+      "6",
+      "-plugin-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "applogger",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ]
+  },
+  "targetDependencyMap" : {
+    "AppLogger" : [
+
+    ],
+    "AppLoggerPackageTests" : [
+      "AppLoggerTests",
+      "AppLogger"
+    ],
+    "AppLoggerTests" : [
+      "AppLogger"
+    ]
+  },
+  "testDiscoveryCommands" : {
+
+  },
+  "testEntryPointCommands" : {
+    "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/AppLoggerPackageTests.derived/runner.swift" : {
+      "inputs" : [
+
+      ],
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/AppLoggerPackageTests.derived/runner.swift"
+        }
+      ]
+    }
+  },
+  "traitConfiguration" : {
+    "default" : {
+
+    }
+  },
+  "writeCommands" : {
+    "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/AppLogger.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/Sources/AppLogger/AppLogger.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/Sources/AppLogger/DeviceInfo.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/Sources/AppLogger/Gzip.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/Sources/AppLogger/IngestKey.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/Sources/AppLogger/JSONValue.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/Sources/AppLogger/Log.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/Sources/AppLogger/LogCategory.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/Sources/AppLogger/LogEvent.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/Sources/AppLogger/LogLevel.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/Sources/AppLogger/LogTransport.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/Sources/AppLogger/PIIScrubber.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/Sources/AppLogger/RemoteLogTransport.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/AppLogger.build/sources"
+    },
+    "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/AppLoggerPackageTests.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/AppLoggerPackageTests.derived/runner.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/AppLoggerPackageTests.build/sources"
+    },
+    "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/AppLoggerPackageTests.product/Objects.LinkFileList" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<link-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/AppLogger.build/AppLogger.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/AppLogger.build/DeviceInfo.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/AppLogger.build/Gzip.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/AppLogger.build/IngestKey.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/AppLogger.build/JSONValue.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/AppLogger.build/Log.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/AppLogger.build/LogCategory.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/AppLogger.build/LogEvent.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/AppLogger.build/LogLevel.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/AppLogger.build/LogTransport.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/AppLogger.build/PIIScrubber.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/AppLogger.build/RemoteLogTransport.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/AppLoggerPackageTests.build/runner.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/AppLoggerTests.build/AppLoggerTests.swift.o"
+        }
+      ],
+      "outputFilePath" : "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/AppLoggerPackageTests.product/Objects.LinkFileList"
+    },
+    "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/AppLoggerTests.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/Tests/AppLoggerTests/AppLoggerTests.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/AppLoggerTests.build/sources"
+    },
+    "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt" : {
+      "alwaysOutOfDate" : true,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<swift-get-version>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+        }
+      ],
+      "outputFilePath" : "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+    }
+  }
+}

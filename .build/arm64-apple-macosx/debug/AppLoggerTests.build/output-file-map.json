@@ -1,0 +1,12 @@
+{
+  "": {
+    "swift-dependencies": "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/AppLoggerTests.build/primary.swiftdeps"
+  },
+  "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/Tests/AppLoggerTests/AppLoggerTests.swift": {
+    "dependencies": "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/AppLoggerTests.build/AppLoggerTests.d",
+    "object": "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/AppLoggerTests.build/AppLoggerTests.swift.o",
+    "swiftmodule": "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/AppLoggerTests.build/AppLoggerTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/AppLoggerTests.build/AppLoggerTests.swiftdeps",
+    "diagnostics": "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/AppLoggerTests.build/AppLoggerTests.dia"
+  }
+}

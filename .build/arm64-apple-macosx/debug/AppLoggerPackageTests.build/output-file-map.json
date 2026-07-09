@@ -1,0 +1,12 @@
+{
+  "": {
+    "swift-dependencies": "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/AppLoggerPackageTests.build/primary.swiftdeps"
+  },
+  "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/AppLoggerPackageTests.derived/runner.swift": {
+    "dependencies": "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/AppLoggerPackageTests.build/runner.d",
+    "object": "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/AppLoggerPackageTests.build/runner.swift.o",
+    "swiftmodule": "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/AppLoggerPackageTests.build/runner~partial.swiftmodule",
+    "swift-dependencies": "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/AppLoggerPackageTests.build/runner.swiftdeps",
+    "diagnostics": "/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/.build/arm64-apple-macosx/debug/AppLoggerPackageTests.build/runner.dia"
+  }
+}

@@ -1,0 +1,12 @@
+/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/Sources/AppLogger/AppLogger.swift
+/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/Sources/AppLogger/DeviceInfo.swift
+/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/Sources/AppLogger/Gzip.swift
+/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/Sources/AppLogger/IngestKey.swift
+/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/Sources/AppLogger/JSONValue.swift
+/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/Sources/AppLogger/Log.swift
+/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/Sources/AppLogger/LogCategory.swift
+/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/Sources/AppLogger/LogEvent.swift
+/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/Sources/AppLogger/LogLevel.swift
+/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/Sources/AppLogger/LogTransport.swift
+/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/Sources/AppLogger/PIIScrubber.swift
+/Users/eriknascimento/Development/Projects/7egend/Logger/AppLogger/Sources/AppLogger/RemoteLogTransport.swift
