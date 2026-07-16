@@ -9,6 +9,8 @@ public struct LogEvent: Sendable, Codable {
     public var context: [String: JSONValue]?
     public var fields: [String: JSONValue]?
     public var client_ts: String
+    /// App-side user identity (e.g. login email) set via `Log.setUser(_:)`.
+    public var user: String?
 
     public init(
         level: LogLevel,
@@ -16,7 +18,8 @@ public struct LogEvent: Sendable, Codable {
         message: String,
         context: [String: JSONValue]? = nil,
         fields: [String: JSONValue]? = nil,
-        client_ts: String
+        client_ts: String,
+        user: String? = nil
     ) {
         self.level = level
         self.category = category
@@ -24,6 +27,7 @@ public struct LogEvent: Sendable, Codable {
         self.context = context
         self.fields = fields
         self.client_ts = client_ts
+        self.user = user
     }
 }
 

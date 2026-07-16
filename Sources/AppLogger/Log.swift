@@ -40,6 +40,14 @@ public enum Log {
         #endif
     }
 
+    /// Identify the app user (e.g. login email) — attached to every subsequent event so
+    /// the panel can filter per person. Pass nil on logout. No-op in release.
+    public static func setUser(_ id: String?) {
+        #if DEBUG
+        LoggerRuntime.setUser(id)
+        #endif
+    }
+
     // Built-in categories.
     public static let network = LogCategory("network")
     public static let ui = LogCategory("ui")

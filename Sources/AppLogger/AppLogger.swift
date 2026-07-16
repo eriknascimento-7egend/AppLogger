@@ -12,6 +12,7 @@ enum LoggerRuntime {
     private static let lock = NSLock()
     nonisolated(unsafe) private static var _transport: RemoteLogTransport?
     nonisolated(unsafe) private static var _subsystem = Bundle.main.bundleIdentifier ?? "AppLogger"
+    nonisolated(unsafe) private static var _user: String?
     nonisolated(unsafe) private static var lifecycleInstalled = false
 
     static func configure(transport: RemoteLogTransport, subsystem: String?) {
@@ -27,6 +28,14 @@ enum LoggerRuntime {
     }
     static var subsystem: String {
         lock.lock(); defer { lock.unlock() }; return _subsystem
+    }
+
+    static var user: String? {
+        lock.lock(); defer { lock.unlock() }; return _user
+    }
+
+    static func setUser(_ id: String?) {
+        lock.lock(); _user = id; lock.unlock()
     }
 
     static func flush() async {
@@ -49,7 +58,8 @@ enum LoggerRuntime {
 
         let event = LogEvent(
             level: level, category: category, message: message,
-            context: context(file, function, line), fields: fields, client_ts: now()
+            context: context(file, function, line), fields: fields, client_ts: now(),
+            user: user
         )
         if let t = transport { Task { await t.enqueue(event) } }
     }
@@ -66,7 +76,8 @@ enum LoggerRuntime {
             level: level, category: category, message: title,
             context: context(file, function, line),
             fields: ["title": .string(title), "content": .string(content)],
-            client_ts: now()
+            client_ts: now(),
+            user: user
         )
         if let t = transport { Task { await t.enqueue(event) } }
     }
