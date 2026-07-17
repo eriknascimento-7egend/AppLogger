@@ -13,12 +13,14 @@ enum LoggerRuntime {
     nonisolated(unsafe) private static var _transport: RemoteLogTransport?
     nonisolated(unsafe) private static var _subsystem = Bundle.main.bundleIdentifier ?? "AppLogger"
     nonisolated(unsafe) private static var _user: String?
+    nonisolated(unsafe) private static var _captureScreenshots = false
     nonisolated(unsafe) private static var lifecycleInstalled = false
 
-    static func configure(transport: RemoteLogTransport, subsystem: String?) {
+    static func configure(transport: RemoteLogTransport, subsystem: String?, captureScreenshots: Bool) {
         lock.lock()
         _transport = transport
         if let subsystem { _subsystem = subsystem }
+        _captureScreenshots = captureScreenshots
         lock.unlock()
         installLifecycleFlush()
     }
@@ -32,6 +34,10 @@ enum LoggerRuntime {
 
     static var user: String? {
         lock.lock(); defer { lock.unlock() }; return _user
+    }
+
+    static var captureScreenshots: Bool {
+        lock.lock(); defer { lock.unlock() }; return _captureScreenshots
     }
 
     static func setUser(_ id: String?) {
@@ -61,7 +67,26 @@ enum LoggerRuntime {
             context: context(file, function, line), fields: fields, client_ts: now(),
             user: user
         )
-        if let t = transport { Task { await t.enqueue(event) } }
+        guard let t = transport else { return }
+
+        #if canImport(UIKit)
+        // On error/fault (opt-in), grab a screenshot, upload it, and attach the URL.
+        if captureScreenshots, level == .error || level == .fault {
+            Task { @MainActor in
+                let shot = ScreenshotCapture.jpeg()
+                var ev = event
+                if let shot, let url = await t.uploadScreenshot(shot) {
+                    var f = ev.fields ?? [:]
+                    f["screenshot_url"] = .string(url)
+                    ev.fields = f
+                }
+                await t.enqueue(ev)
+            }
+            return
+        }
+        #endif
+
+        Task { await t.enqueue(event) }
     }
 
     /// Large content: chunk on the console (os.Logger truncates ~1 KB dynamic text),

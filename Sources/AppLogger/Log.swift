@@ -19,7 +19,8 @@ public enum Log {
         endpoint: URL = Log.defaultEndpoint,
         device: DeviceInfo = .current(),
         scrubber: PIIScrubber = .default,
-        subsystem: String? = nil
+        subsystem: String? = nil,
+        captureScreenshots: Bool = false
     ) {
         #if DEBUG
         guard let ingestKey = IngestKey(key) else {
@@ -29,7 +30,7 @@ public enum Log {
         let transport = RemoteLogTransport(
             endpoint: endpoint, key: ingestKey, device: device, scrubber: scrubber
         )
-        LoggerRuntime.configure(transport: transport, subsystem: subsystem)
+        LoggerRuntime.configure(transport: transport, subsystem: subsystem, captureScreenshots: captureScreenshots)
         #endif
     }
 

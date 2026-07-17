@@ -123,6 +123,28 @@ public actor RemoteLogTransport: LogTransport {
         }
     }
 
+    /// Uploads a screenshot (error context) to the `upload-screenshot` function and
+    /// returns its public URL. Same host as the ingest endpoint, authed with the key.
+    func uploadScreenshot(_ data: Data) async -> String? {
+        var comps = URLComponents(url: endpoint, resolvingAgainstBaseURL: false)
+        let dir = (comps?.path as NSString?)?.deletingLastPathComponent ?? ""
+        comps?.path = dir + "/upload-screenshot"
+        guard let url = comps?.url else { return nil }
+
+        var req = URLRequest(url: url)
+        req.httpMethod = "POST"
+        req.setValue("image/jpeg", forHTTPHeaderField: "Content-Type")
+        req.setValue("Bearer \(key.raw)", forHTTPHeaderField: "Authorization")
+        do {
+            let (respData, response) = try await urlSession.upload(for: req, from: data)
+            guard let http = response as? HTTPURLResponse, (200..<300).contains(http.statusCode) else { return nil }
+            let obj = try JSONSerialization.jsonObject(with: respData) as? [String: Any]
+            return obj?["url"] as? String
+        } catch {
+            return nil
+        }
+    }
+
     private func requeue(_ batch: [LogEvent]) {
         buffer.insert(contentsOf: batch, at: 0)
         if buffer.count > maxBuffer {
